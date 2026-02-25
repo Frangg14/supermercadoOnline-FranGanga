@@ -13,9 +13,8 @@ class PermissionSeeder extends Seeder
      */
     public function run(): void
     {
-        app()[\Spatie\Permission\PermissionRegistrar::class]->forgetCachedPermissions();
 
-        $permissions = [
+        /*$permissions = [
             'ver productos',
             'ver un producto',
             'crear producto',
@@ -58,9 +57,9 @@ class PermissionSeeder extends Seeder
                 'name' => $permission,
                 'guard_name' => 'api'
             ]);
-        }
+        }*/
         // Productos
-        /*Permission::create(['name' => 'ver productos', 'guard_name' => 'api']);
+        Permission::create(['name' => 'ver productos', 'guard_name' => 'api']);
         Permission::create(['name' => 'ver un producto', 'guard_name' => 'api']);
         Permission::create(['name' => 'crear producto', 'guard_name' => 'api']);
         Permission::create(['name' => 'editar producto', 'guard_name' => 'api']);
@@ -108,6 +107,6 @@ class PermissionSeeder extends Seeder
         Permission::create(['name' => 'ver usuario', 'guard_name' => 'api']);
         Permission::create(['name' => 'crear usuario', 'guard_name' => 'api']);
         Permission::create(['name' => 'editar usuario', 'guard_name' => 'api']);
-        Permission::create(['name' => 'eliminar usuario', 'guard_name' => 'api']);*/
+        Permission::create(['name' => 'eliminar usuario', 'guard_name' => 'api']);
     }
 }

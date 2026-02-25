@@ -22,20 +22,8 @@ class RoleSeeder extends Seeder
 
         // Permisos Admin
         $admin = Role::findByName('Admin','api');
-        $admin->givePermissionTo([
-            'ver productos',
-            'ver un producto',
-            'crear producto',
-            'editar producto',
-            'eliminar producto',
-            'ver detalle pedido',
-            'crear detalle pedido',
-            'editar detalle pedido',
-            'ver usuario',
-            'editar usuario',
-            'eliminar usuario',
-            'crear usuario',
-        ]);
+        $admin->givePermissionTo(Permission::all());
+
 
         // Permisos Usuario
         $usuario = Role::findByName('Usuario','api');
